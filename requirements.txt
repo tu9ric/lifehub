@@ -1,0 +1,7 @@
+Django>=5.2.8,<5.3
+cryptography>=46,<49
+gunicorn>=23,<24
+whitenoise>=6.8,<7
+psycopg[binary]>=3.2,<4
+pywebpush>=2.0,<3
+python-dateutil>=2.9,<3

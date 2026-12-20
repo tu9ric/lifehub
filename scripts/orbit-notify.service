@@ -1,0 +1,7 @@
+[Unit]
+Description=Orbit push reminders
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/lifehub
+EnvironmentFile=-%h/.config/orbit/push.env
+ExecStart=%h/Projects/lifehub/.venv/bin/python manage.py notify

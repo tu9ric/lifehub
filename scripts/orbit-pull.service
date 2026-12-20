@@ -1,0 +1,6 @@
+[Unit]
+Description=Download encrypted Orbit backups
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/orbit/pull.env
+ExecStart=%h/Projects/lifehub/scripts/pull-backups.sh

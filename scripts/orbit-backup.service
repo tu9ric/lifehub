@@ -1,0 +1,7 @@
+[Unit]
+Description=Encrypted Orbit backup
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/lifehub
+EnvironmentFile=%h/.config/orbit/backup.env
+ExecStart=%h/Projects/lifehub/scripts/backup-daily.sh
